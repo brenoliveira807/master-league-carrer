@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>La Liga</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+</head>
+<body style="background: linear-gradient(180deg, #37003C 47.99%, #000000 100%);"> 
+ 
+<!-- Objeto animado no background (fixo na rolagem) -->
+<div style="
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 870px;
+    height: 870px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    border-radius: 870px;
+    background: #37003C;
+    filter: blur(250px);
+    animation: kf_120_594_scale_0 2s linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    z-index: -1;
+"></div>
+
+<style>
+@keyframes kf_120_594_scale_0 {
+    0% { 
+        width: 870px;
+        height: 870px;
+    }  
+    100% { 
+        width: 1200px;
+        height: 1200px;
+    } 
+}
+</style>
+
+    <div class="container">
+        <div class="header-competicao">
+            <div class="temporada">
+                <button class="botao" onclick="window.location.href='./index.html'">
+                    <span class="botao-texto">Back</span>
+                </button>
+                <div class="line"></div>
+                <div class="texto-temporada">Temporada 2028</div>
+            </div>
+
+<div class="logo-competicao-amistoso">
+                    <img src="./escudos/laliga-spain-logo-footylogos-320.webp" width="100px" alt="Logo">
+                </div>
+                <div class="nome-competicao">La Liga</div>
+            </div>
+
+            <div class="temporada">
+                <div class="texto-temporada">Barcelona</div>
+                <div class="line"></div>
+            </div>
+        </div>
+<div class="tabela"><div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">5</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">0</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/villarreal-cf-logo-footylogos-320.webp" alt="Villareal"></div>
+            <div class="nome-do-time-fora">Villareal</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Osasuna</div>
+            <div class="img-wrapper"><img src="./escudos/osasuna-logo-footylogos-320.webp" alt="Osasuna"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">1</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">4</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">2</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">0</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/rayo-vallecano-logo-footylogos-320.webp" alt="Rayo Vallecano"></div>
+            <div class="nome-do-time-fora">Rayo Vallecano</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Deportivo Alavés</div>
+            <div class="img-wrapper"><img src="./escudos/deportivo-alaves-logo-footylogos-320.webp" alt="Deportivo Alavés"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">0</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">2</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">3</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">1</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/athletic-club-bilbao-logo-footylogos-320.webp" alt="Athletic Club Bilbao"></div>
+            <div class="nome-do-time-fora">Athletic Club Bilbao</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Las Palmas</div>
+            <div class="img-wrapper"><img src="./escudos/las-palmas-logo-footylogos-320.webp" alt="Las Palmas"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">0</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">2</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">5</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">2</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/girona-logo-footylogos-320.webp" alt="Girona"></div>
+            <div class="nome-do-time-fora">Girona</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-defeat"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Real Madrid</div>
+            <div class="img-wrapper"><img src="./escudos/real-madrid-logo-footylogos-320.webp" alt="Real Madrid"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">2</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">0</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">3</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">2</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/sevilla-fc-logo-footylogos-320.webp" alt="Sevilla"></div>
+            <div class="nome-do-time-fora">Sevilla</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Real Valladolid</div>
+            <div class="img-wrapper"><img src="./escudos/real-valladolid-logo-footylogos-320.webp" alt="Real Valladolid"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">1</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">4</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">2</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">1</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/atletico-madrid-logo-footylogos-320.webp" alt="Atlético de Madrid"></div>
+            <div class="nome-do-time-fora">Atlético de Madrid</div>
+        </div>
+    </div>
+</div>
+
+<div class="matches-row">
+    <div class="indicator indicator-draw"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Real Sociedad</div>
+            <div class="img-wrapper"><img src="./escudos/real-sociedad-logo-footylogos-320.webp" alt="Real Sociedad"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">0</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">0</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+<!-- EMPATE - Barcelona 1x1 Real Betis -->
+<div class="matches-row">
+    <div class="indicator indicator-draw"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Barcelona</div>
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">1</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">1</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/real-betis-balompie-logo-footylogos-320.webp" alt="Real Betis"></div>
+            <div class="nome-do-time-fora">Real Betis</div>
+        </div>
+    </div>
+</div>
+<!-- VITÓRIA - Eibar 0x1 Barcelona -->
+<div class="matches-row">
+    <div class="indicator indicator-victory"></div>
+    <div class="row">
+        <div class="time-casa">
+            <div class="nome-do-time-casa">Eibar</div>
+            <div class="img-wrapper"><img src="./escudos/eibar-logo-footylogos-320.webp" alt="Eibar"></div>
+        </div>
+
+        <div class="placar">
+            <div class="ponto-casa">0</div>
+            <div class="versus">X</div>
+            <div class="ponto-visitante">1</div>
+        </div>
+
+        <div class="time-visitante">
+            <div class="img-wrapper"><img src="./escudos/fc-barcelona-logo-footylogos-320.webp" alt="Barcelona"></div>
+            <div class="nome-do-time-fora">Barcelona</div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
